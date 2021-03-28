@@ -23,6 +23,7 @@ conda activate model2roms
 conda install esmf xarray netcdf4 progressbar2 
 ```
 
+[Sea-ice](https://github.com/trondkr/model2roms/blob/master/Examples/Figures/temp_Antarctic.png)
 <h2>Background</h2>
 
 For the last few years I have been working on this toolbox model2roms. This toolbox is a collection of Python
