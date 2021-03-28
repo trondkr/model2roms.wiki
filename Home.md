@@ -1,18 +1,18 @@
 <h1>Model2roms</h1>
 
 ![Build status][image-1]
-![CodeBeat][image-2]
+![codebeat badge](https://codebeat.co/badges/cf0f4bfc-a186-4dfc-9e6a-291b7e985492)
 ![License][image-3]
 ![License][image-4]
 
 
 [image-1]:	https://badge.buildkite.com/8b25e9518aca90534a2a0755dd0623dc91533ba7ca5bd42dde.svg
-[image-2]:	https://codebeat.co/badges/cf0f4bfc-a186-4dfc-9e6a-291b7e985492
+[image-2]:	https://codebeat.co/projects/github-com-trondkr-model2roms-master
 [image-3]:	https://img.shields.io/github/license/trondkr/model2roms.svg
 [image-4]:	https://img.shields.io/github/last-commit/trondkr/model2roms.svg
 
-Model2roms is a Python toolbox for creating the necessary climatology, boundary, and initial ocean forcing files 
-required to run the ROMS (<a href="http://myroms.org/" target="_blank">Regional Ocean Modeling System</a>) model. The latest version of model2roms can convert several popular model hindcasts and projections including the NORESM (Norways Earth System Model), SODA global re-analysis, and GLORYS (Mercator Ocean) to be used as forcing files for a given ROMS grid structure.
+Model2roms is a Python toolbox for creating the necessary climatology, boundary, and initial forcing files 
+required to run the ROMS (<a href="http://myroms.org/" target="_blank">Regional Ocean Modeling System</a>) model. The latest version of model2roms can convert several popular model hindcasts and projections including the NORESM (Norways Earth System Model), **SODA** global re-analysis, and **[GLORYS](https://resources.marine.copernicus.eu/?option=com_csw&view=details&product_id=GLOBAL_REANALYSIS_PHY_001_030)** (Mercator Ocean) to be used as forcing files for a given ROMS grid structure.
 
 <li>Support for using Earth System Modeling Framework as the default interpolation method. This allows the input data to be on any kind of grid structure (e.g. irregular) as long as geographical information such as longitude and latitude of grid cells are available. The implementation uses the Python interface to ESMF which can be found here: <a href="https://www.earthsystemcog.org/projects/esmpy/" target="_blank">www.earthsystemcog.org/projects/esmpy/</a>. Using ESMF significantly increases the speed of the interpolation. As an example, interpolating one variable (e.g. temperature distribution) from a global irregular grid to a local non-rectangular grid of size 1250x789, at 70 different depth levels, takes 3 seconds on a Mac Laptop Pro. Additional information as to how to install ESMF and ESMPy from source on Mac OSX is available <a href="http://www.trondkristiansen.com/?page_id=1302" target="_blank">www.trondkristiansen.com/</a>. For most people, installing using Anaconda would be the best option:
 
