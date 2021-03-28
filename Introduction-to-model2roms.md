@@ -1,14 +1,14 @@
 <h1>Model2roms</h1>
 
-![Build status][image-1]
-![codebeat badge](https://codebeat.co/badges/cf0f4bfc-a186-4dfc-9e6a-291b7e985492)
-![License][image-3]
+[![Build status](https://badge.buildkite.com/8b25e9518aca90534a2a0755dd0623dc91533ba7ca5bd42dde.svg)][image-1]
+[![codebeat badge](https://codebeat.co/badges/cf0f4bfc-a186-4dfc-9e6a-291b7e985492)][image-2]
+[![License](https://badge.buildkite.com/8b25e9518aca90534a2a0755dd0623dc91533ba7ca5bd42dde.svg)][image-3]
 ![License][image-4]
 
 
-[image-1]:	https://badge.buildkite.com/8b25e9518aca90534a2a0755dd0623dc91533ba7ca5bd42dde.svg
+[image-1]:	https://buildkite.com/rask-dev-llc/model2roms
 [image-2]:	https://codebeat.co/projects/github-com-trondkr-model2roms-master
-[image-3]:	https://img.shields.io/github/license/trondkr/model2roms.svg
+[image-3]:	https://badge.buildkite.com/8b25e9518aca90534a2a0755dd0623dc91533ba7ca5bd42dde.svg
 [image-4]:	https://img.shields.io/github/last-commit/trondkr/model2roms.svg
 
 Model2roms is a Python toolbox for creating the necessary climatology, boundary, and initial forcing files 
